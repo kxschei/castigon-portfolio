@@ -47,7 +47,7 @@ export const profile = {
   email: "castigonlloyd@gmail.com",
   /** Shown in the footer next to the copyright. */
   motto: "From fixing PCs to building software, one problem at a time.",
-  bio: "I am a 2nd-year BSIT student at Holy Cross of Davao College passionate about building practical software solutions and exploring UI/UX design. I love turning complex problems into simple, user-friendly interfaces. My tech journey started in our family computer shop. Watching my father troubleshoot hardware sparked my curiosity, and I quickly learned how to assemble PCs and fix them myself. Combined with my love for gaming, this grew into a deep passion for technology. Today, I manage the technical side of our shop, and I brought that same hands-on problem-solving mindset into my IT studies in college.",
+  bio: "I am a BSIT student at Holy Cross of Davao College passionate about building practical software solutions and exploring UI/UX design. I love turning complex problems into simple, user-friendly interfaces. My tech journey started in our family computer shop. Watching my father troubleshoot hardware sparked my curiosity, and I quickly learned how to assemble PCs and fix them myself. Combined with my love for gaming, this grew into a deep passion for technology. Today, I manage the technical side of our shop, and I brought that same hands-on problem-solving mindset into my IT studies in college.",
 };
 
 type Channel = {
@@ -249,7 +249,6 @@ export const skillGroups: SkillGroup[] = [
 export const aboutDetails = [
   { label: "Full Name", value: "Cedrex Castigon" },
   { label: "Program", value: "Bachelor of Science in Information Technology" },
-  { label: "Year Level", value: "2nd Year" },
   { label: "Location", value: "Davao City, Philippines" },
 ];
 
