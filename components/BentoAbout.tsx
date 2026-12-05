@@ -70,7 +70,13 @@ export default function BentoAbout() {
             <Label>About Me</Label>
 
             {/* 1. Bio */}
-            <p className="text-sm leading-relaxed text-ink/80 sm:text-base">{profile.bio}</p>
+            <div className="space-y-4">
+              {profile.bio.map((paragraph) => (
+                <p key={paragraph} className="text-sm leading-relaxed text-ink/80 sm:text-base">
+                  {paragraph}
+                </p>
+              ))}
+            </div>
 
             {/* 2. Details — table-style rows */}
             <dl className="mt-8 border-t border-line">

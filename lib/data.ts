@@ -47,7 +47,11 @@ export const profile = {
   email: "castigonlloyd@gmail.com",
   /** Shown in the footer next to the copyright. */
   motto: "From fixing PCs to building software, one problem at a time.",
-  bio: "I am a BSIT student at Holy Cross of Davao College passionate about building practical software solutions and exploring UI/UX design. I love turning complex problems into simple, user-friendly interfaces. My tech journey started in our family computer shop. Watching my father troubleshoot hardware sparked my curiosity, and I quickly learned how to assemble PCs and fix them myself. Combined with my love for gaming, this grew into a deep passion for technology. Today, I manage the technical side of our shop, and I brought that same hands-on problem-solving mindset into my IT studies in college.",
+  /** About Me text; each string is one paragraph. */
+  bio: [
+    "I'm a Full-Stack Developer with a strong interest in UI/UX Design. I enjoy building practical software solutions that combine clean design, responsive layouts, and seamless functionality from the database to the user interface.",
+    "Through my academic background as a BSIT graduate and my hands-on experience managing the technical side of our family computer shop, I've developed a strong problem-solving mindset. I'm always eager to explore new technologies, improve my development skills, and turn complex problems into simple, meaningful digital experiences.",
+  ],
 };
 
 type Channel = {
