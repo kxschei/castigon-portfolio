@@ -14,9 +14,9 @@ const anton = Anton({
   subsets: ["latin"],
 });
 
-const title = "Cedrex Castigon — BSIT Student & Aspiring Developer";
+const title = "Cedrex Castigon — Full-Stack Developer & UI/UX Enthusiast";
 const description =
-  "Portfolio of Cedrex Castigon, a 2nd-year BSIT student at Holy Cross of Davao College building practical software and exploring UI/UX design.";
+  "Portfolio of Cedrex Castigon, a Full-Stack Developer with a strong interest in UI/UX design, building practical software solutions from the database to the user interface.";
 
 // Absolute base for link-preview URLs (the share image comes from app/opengraph-image.tsx).
 // On Vercel this is the production domain automatically; set NEXT_PUBLIC_SITE_URL for other hosts.
