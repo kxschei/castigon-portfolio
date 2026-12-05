@@ -5,7 +5,7 @@ import { experience, profile } from "@/lib/data";
 
 export const resume = {
   name: profile.name,
-  tagline: "BSIT Student & Aspiring Developer",
+  tagline: "Full-Stack Developer & UI/UX Enthusiast",
 
   contact: {
     email: profile.email,
